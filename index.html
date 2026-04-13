@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rankers Vidhyapeeth – Premium Coaching Institute</title>
+<link href="./Rankers Vidhyapeeth – Premium Coaching Institute_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --bg2: #111118;
+    --bg3: #16161f;
+    --card: #1a1a26;
+    --border: rgba(255,255,255,0.07);
+    --accent: #f5a623;
+    --accent2: #e8850a;
+    --blue: #4f9cf9;
+    --text: #f0f0f5;
+    --muted: #8888a0;
+    --white: #ffffff;
+    --radius: 14px;
+    --font-head: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-body); line-height: 1.7; overflow-x: hidden; }
+
+  /* ── ANNOUNCEMENT BAR ── */
+  .announce {
+    background: linear-gradient(90deg, #f5a623 0%, #f77f00 100%);
+    color: #0a0a0f;
+    text-align: center;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: var(--font-head);
+    letter-spacing: 0.02em;
+    position: relative;
+    z-index: 100;
+  }
+  .announce a { color: #0a0a0f; text-decoration: underline; }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background: rgba(10,10,15,0.92);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+  }
+  .logo {
+    font-family: var(--font-head);
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--white);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-icon {
+    width: 36px; height: 36px;
+    background: var(--accent);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; font-weight: 800; color: #0a0a0f;
+  }
+  .logo span { color: var(--accent); }
+  .nav-links { display: flex; gap: 2px; list-style: none; align-items: center; }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color .2s, background .2s;
+  }
+  .nav-links a:hover { color: var(--white); background: rgba(255,255,255,0.06); }
+  .nav-links a.active { color: var(--accent); }
+  .nav-cta {
+    background: var(--accent);
+    color: #0a0a0f !important;
+    font-weight: 700 !important;
+    padding: 9px 20px !important;
+  }
+  .nav-cta:hover { background: var(--accent2) !important; color: #0a0a0f !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 6px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: .3s; }
+
+  /* ── HERO ── */
+  #home {
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 5% 60px;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; z-index: 0;
+    background:
+      radial-gradient(ellipse 70% 60% at 60% 30%, rgba(245,166,35,0.10) 0%, transparent 70%),
+      radial-gradient(ellipse 50% 50% at 20% 80%, rgba(79,156,249,0.07) 0%, transparent 60%);
+  }
+  .hero-grid {
+    position: absolute; inset: 0; z-index: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 80% at center, black 40%, transparent 100%);
+  }
+  .hero-content { position: relative; z-index: 1; max-width: 700px; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(245,166,35,0.12);
+    border: 1px solid rgba(245,166,35,0.3);
+    color: var(--accent);
+    font-size: 12px; font-weight: 600; letter-spacing: .05em;
+    padding: 6px 14px; border-radius: 100px;
+    margin-bottom: 24px; text-transform: uppercase;
+  }
+  .hero-badge::before { content:'★'; font-size: 10px; }
+  h1 {
+    font-family: var(--font-head);
+    font-size: clamp(34px, 5.5vw, 64px);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 20px;
+  }
+  h1 .highlight { color: var(--accent); }
+  .hero-sub {
+    font-size: 18px; color: var(--muted);
+    margin-bottom: 36px; max-width: 520px;
+    font-weight: 300; line-height: 1.6;
+  }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 28px; border-radius: 10px;
+    font-size: 15px; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+    border: none; transition: all .22s; font-family: var(--font-body);
+  }
+  .btn-primary { background: var(--accent); color: #0a0a0f; }
+  .btn-primary:hover { background: var(--accent2); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,166,35,0.3); }
+  .btn-outline { background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,0.2); }
+  .btn-outline:hover { border-color: #25D366; color: #25D366; background: rgba(37,211,102,0.08); transform: translateY(-2px); }
+  .hero-stats { display: flex; gap: 36px; margin-top: 50px; flex-wrap: wrap; }
+  .stat { }
+  .stat-num { font-family: var(--font-head); font-size: 28px; font-weight: 800; color: var(--white); }
+  .stat-label { font-size: 13px; color: var(--muted); }
+
+  /* ── SECTIONS ── */
+  section { padding: 90px 5%; }
+  .section-tag {
+    display: inline-block;
+    background: rgba(245,166,35,0.1); border: 1px solid rgba(245,166,35,0.25);
+    color: var(--accent); font-size: 11px; font-weight: 700;
+    letter-spacing: .1em; text-transform: uppercase;
+    padding: 5px 14px; border-radius: 100px; margin-bottom: 16px;
+  }
+  h2 {
+    font-family: var(--font-head);
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 800; color: var(--white);
+    line-height: 1.15; margin-bottom: 16px;
+  }
+  h2 .accent { color: var(--accent); }
+  .section-sub { font-size: 17px; color: var(--muted); max-width: 560px; line-height: 1.65; margin-bottom: 52px; font-weight: 300; }
+
+  /* ── ABOUT ── */
+  #about { background: var(--bg2); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .about-image {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px;
+    display: flex; flex-direction: column; gap: 20px;
+  }
+  .about-feature { display: flex; gap: 16px; align-items: flex-start; }
+  .feat-icon {
+    width: 44px; height: 44px; border-radius: 10px;
+    background: rgba(245,166,35,0.12);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; flex-shrink: 0;
+  }
+  .feat-title { font-size: 15px; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+  .feat-desc { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+  /* ── COURSES ── */
+  #courses { background: var(--bg); }
+  .courses-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .course-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+    position: relative; overflow: hidden;
+  }
+  .course-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--blue));
+    opacity: 0; transition: opacity .25s;
+  }
+  .course-card:hover { transform: translateY(-5px); border-color: rgba(245,166,35,0.3); box-shadow: 0 16px 40px rgba(0,0,0,0.4); }
+  .course-card:hover::before { opacity: 1; }
+  .course-badge {
+    display: inline-block; font-size: 11px; font-weight: 700;
+    padding: 4px 12px; border-radius: 6px; margin-bottom: 16px;
+    background: rgba(79,156,249,0.12); color: var(--blue); letter-spacing: .04em;
+  }
+  .course-card h3 { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--white); margin-bottom: 10px; }
+  .course-card p { font-size: 14px; color: var(--muted); line-height: 1.6; margin-bottom: 22px; }
+  .btn-sm {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 9px 18px; border-radius: 8px;
+    font-size: 13px; font-weight: 600;
+    background: rgba(245,166,35,0.1); color: var(--accent);
+    border: 1px solid rgba(245,166,35,0.25);
+    cursor: pointer; text-decoration: none;
+    transition: background .2s, transform .2s; font-family: var(--font-body);
+  }
+  .btn-sm:hover { background: var(--accent); color: #0a0a0f; transform: translateY(-1px); }
+
+  /* ── WHY US ── */
+  #features { background: var(--bg2); }
+  .features-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+  .feature-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: border-color .2s, transform .2s;
+  }
+  .feature-card:hover { border-color: rgba(245,166,35,0.25); transform: translateY(-3px); }
+  .feature-icon { font-size: 32px; margin-bottom: 16px; }
+  .feature-card h3 { font-family: var(--font-head); font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+  .feature-card p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+  /* ── FACULTY ── */
+  #faculty { background: var(--bg); }
+  .faculty-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+  .faculty-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform .25s, box-shadow .25s;
+  }
+  .faculty-card:hover { transform: translateY(-5px); box-shadow: 0 20px 50px rgba(0,0,0,0.4); }
+  .faculty-top {
+    background: linear-gradient(135deg, rgba(245,166,35,0.12) 0%, rgba(79,156,249,0.08) 100%);
+    padding: 36px 28px 28px;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .faculty-avatar {
+    width: 88px; height: 88px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-head); font-size: 30px; font-weight: 800;
+    color: #0a0a0f; margin-bottom: 16px;
+    border: 3px solid rgba(245,166,35,0.3);
+  }
+  .faculty-card h3 { font-family: var(--font-head); font-size: 20px; font-weight: 800; color: var(--white); margin-bottom: 5px; }
+  .faculty-role { font-size: 13px; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+  .faculty-bottom { padding: 22px 28px; }
+  .faculty-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .tag {
+    font-size: 12px; padding: 4px 12px; border-radius: 6px;
+    background: rgba(255,255,255,0.05); color: var(--muted);
+    border: 1px solid var(--border);
+  }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--bg2); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+  .contact-info h3 { font-family: var(--font-head); font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 24px; }
+  .info-row { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 20px; }
+  .info-icon { font-size: 20px; width: 42px; height: 42px; background: rgba(245,166,35,0.1); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .info-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
+  .info-val { font-size: 15px; color: var(--text); margin-top: 2px; }
+  .info-val a { color: var(--accent); text-decoration: none; }
+  .contact-form { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 36px; }
+  .contact-form h3 { font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--white); margin-bottom: 24px; }
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 8px; text-transform: uppercase; letter-spacing: .04em; }
+  .form-group input,
+  .form-group textarea {
+    width: 100%; background: var(--bg3); border: 1px solid var(--border);
+    border-radius: 10px; padding: 13px 16px; color: var(--text);
+    font-size: 15px; font-family: var(--font-body);
+    transition: border-color .2s; outline: none;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus { border-color: var(--accent); }
+  .form-group textarea { resize: vertical; min-height: 110px; }
+  .btn-submit {
+    width: 100%; padding: 14px; background: var(--accent); color: #0a0a0f;
+    border: none; border-radius: 10px; font-size: 15px; font-weight: 700;
+    cursor: pointer; font-family: var(--font-body);
+    transition: background .2s, transform .2s;
+  }
+  .btn-submit:hover { background: var(--accent2); transform: translateY(-2px); }
+  .form-success { display: none; text-align: center; padding: 20px; color: #25D366; font-weight: 600; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--bg3);
+    border-top: 1px solid var(--border);
+    padding: 48px 5% 28px;
+  }
+  .footer-top { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 32px; margin-bottom: 36px; }
+  .footer-brand p { font-size: 14px; color: var(--muted); max-width: 300px; margin-top: 12px; line-height: 1.7; }
+  .footer-links h4, .footer-contact h4 { font-family: var(--font-head); font-size: 14px; font-weight: 700; color: var(--white); margin-bottom: 16px; letter-spacing: .04em; }
+  .footer-links ul { list-style: none; }
+  .footer-links li { margin-bottom: 10px; }
+  .footer-links a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color .2s; }
+  .footer-links a:hover { color: var(--accent); }
+  .footer-contact p { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+  .footer-contact a { color: var(--muted); text-decoration: none; transition: color .2s; }
+  .footer-contact a:hover { color: var(--accent); }
+  .footer-bottom { border-top: 1px solid var(--border); padding-top: 22px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .footer-bottom p { font-size: 13px; color: var(--muted); }
+
+  /* ── WHATSAPP FLOAT ── */
+  .wa-float {
+    position: fixed; bottom: 28px; right: 28px; z-index: 9999;
+    width: 58px; height: 58px; border-radius: 50%;
+    background: #25D366;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+    cursor: pointer; text-decoration: none;
+    transition: transform .25s, box-shadow .25s;
+    animation: wapulse 2.5s infinite;
+  }
+  .wa-float:hover { transform: scale(1.1); box-shadow: 0 10px 30px rgba(37,211,102,0.5); animation: none; }
+  .wa-float svg { width: 30px; height: 30px; }
+  @keyframes wapulse {
+    0%, 100% { box-shadow: 0 6px 20px rgba(37,211,102,0.4), 0 0 0 0 rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 6px 20px rgba(37,211,102,0.4), 0 0 0 12px rgba(37,211,102,0); }
+  }
+
+  /* ── DIVIDER ── */
+  .divider { width: 60px; height: 4px; background: linear-gradient(90deg, var(--accent), var(--blue)); border-radius: 2px; margin-bottom: 24px; }
+
+  /* ── MOBILE ── */
+  @media (max-width: 768px) {
+    .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: rgba(10,10,15,0.98); padding: 16px; gap: 4px; }
+    .nav-links.open { display: flex; }
+    .hamburger { display: flex; }
+    nav { position: sticky; }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; }
+    .hero-stats { gap: 24px; }
+    .footer-top { flex-direction: column; }
+    .footer-bottom { flex-direction: column; align-items: center; text-align: center; }
+    section { padding: 60px 5%; }
+    .wa-float { bottom: 20px; right: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announce">
+  🎓 Admissions Open 2026–27 &nbsp;|&nbsp; Limited Seats Available &nbsp;|&nbsp; Contact: <a href="tel:8770232537">8770232537</a>
+</div>
+
+<!-- Nav -->
+<nav id="navbar">
+  <a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#home" class="logo">
+    <div class="logo-icon">R</div>
+    Rankers <span>&nbsp;Vidhyapeeth</span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#home" class="">Home</a></li>
+    <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#about" class="">About</a></li>
+    <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#courses" class="">Courses</a></li>
+    <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#faculty" class="">Faculty</a></li>
+    <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#features" class="">Facilities</a></li>
+    <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#contact" class="">Contact</a></li>
+    <li><a href="https://wa.me/918770232537" class="nav-cta" target="_blank">Enroll Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">MP Board Specialists · Ichhawar, Sehore</div>
+    <h1>Rankers Vidhyapeeth –<br><span class="highlight">Shaping Future Toppers</span></h1>
+    <p class="hero-sub">Premium Coaching for Class 9–12 &nbsp;|&nbsp; MP Board Specialists &nbsp;|&nbsp; AI-Powered Smart Learning</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/918770232537?text=Hello%2C%20I%20want%20to%20enroll%20at%20Rankers%20Vidhyapeeth" class="btn btn-primary" target="_blank">✦ Enroll Now</a>
+      <a href="https://wa.me/918770232537" class="btn btn-outline" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.122 1.525 5.854L.057 23.215a.75.75 0 0 0 .921.921l5.362-1.468A11.953 11.953 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22.043c-1.99 0-3.852-.553-5.434-1.511l-.39-.232-4.04 1.107 1.108-4.04-.233-.39A10.01 10.01 0 0 1 1.957 12C1.957 6.446 6.446 1.957 12 1.957S22.043 6.446 22.043 12 17.554 22.043 12 22.043z"></path></svg>
+        WhatsApp Us
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Students Enrolled</div></div>
+      <div class="stat"><div class="stat-num">95%</div><div class="stat-label">Board Result Rate</div></div>
+      <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Years Experience</div></div>
+      <div class="stat"><div class="stat-num">Class 9–12</div><div class="stat-label">All Subjects</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="section-tag">About Us</div>
+  <div class="about-grid">
+    <div>
+      <div class="divider"></div>
+      <h2>Where <span class="accent">Excellence</span> Meets Modern Learning</h2>
+      <p style="color:var(--muted);font-size:16px;line-height:1.8;margin-bottom:20px;">Rankers Vidhyapeeth is a premium coaching institute located in Ichhawar, Sehore — built on the vision of making quality education accessible to every student in Madhya Pradesh.</p>
+      <p style="color:var(--muted);font-size:16px;line-height:1.8;margin-bottom:20px;">Founded by <strong style="color:var(--white)">Mahen Sir</strong>, a distinguished Physics expert, and led academically by <strong style="color:var(--white)">Sudeep Sir</strong> as Principal, our institute combines traditional deep teaching methods with cutting-edge AI-powered learning tools.</p>
+      <p style="color:var(--muted);font-size:16px;line-height:1.8;">We specialize in <strong style="color:var(--accent)">MP Board preparation for Class 10 &amp; 12</strong> and provide concept-based teaching with personal attention to every student.</p>
+    </div>
+    <div class="about-image">
+      <div class="about-feature">
+        <div class="feat-icon">🏫</div>
+        <div><div class="feat-title">Smart Board Classrooms</div><div class="feat-desc">Every class is taught using interactive smart boards for visual and conceptual clarity.</div></div>
+      </div>
+      <div class="about-feature">
+        <div class="feat-icon">🤖</div>
+        <div><div class="feat-title">AI-Powered Learning</div><div class="feat-desc">AI tools assist students with doubt solving, practice, and personalised study paths.</div></div>
+      </div>
+      <div class="about-feature">
+        <div class="feat-icon">🎯</div>
+        <div><div class="feat-title">Result-Oriented Teaching</div><div class="feat-desc">Focused, exam-ready curriculum with regular tests and performance tracking.</div></div>
+      </div>
+      <div class="about-feature">
+        <div class="feat-icon">👨‍🏫</div>
+        <div><div class="feat-title">Experienced Faculty</div><div class="feat-desc">Expert teachers with deep subject knowledge and years of coaching experience.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Courses -->
+<section id="courses">
+  <div style="text-align:center;">
+    <div class="section-tag">Our Courses</div>
+    <div class="divider" style="margin:0 auto 16px;"></div>
+    <h2>Programs <span class="accent">Designed to Win</span></h2>
+    <p class="section-sub" style="margin:0 auto 52px;">From foundational concepts to board exam mastery — we have a course for every student.</p>
+  </div>
+  <div class="courses-grid">
+    <div class="course-card">
+      <div class="course-badge">Class 9</div>
+      <h3>Foundation Physics</h3>
+      <p>Build a rock-solid foundation in Physics with concept-first teaching, experiments, and regular practice for Class 9 students.</p>
+      <a href="https://wa.me/918770232537?text=I%27m%20interested%20in%20Class%209%20Foundation%20Physics" class="btn-sm" target="_blank">Enroll Now →</a>
+    </div>
+    <div class="course-card">
+      <div class="course-badge">Class 10</div>
+      <h3>MP Board Preparation</h3>
+      <p>Comprehensive Class 10 MP Board coaching with full syllabus coverage, past paper practice, and regular mock tests.</p>
+      <a href="https://wa.me/918770232537?text=I%27m%20interested%20in%20Class%2010%20MP%20Board%20Coaching" class="btn-sm" target="_blank">Enroll Now →</a>
+    </div>
+    <div class="course-card">
+      <div class="course-badge">Class 11</div>
+      <h3>Science Coaching</h3>
+      <p>Structured Science coaching for Class 11 with focus on Physics, Chemistry, and Mathematics fundamentals for board and competitive exams.</p>
+      <a href="https://wa.me/918770232537?text=I%27m%20interested%20in%20Class%2011%20Science%20Coaching" class="btn-sm" target="_blank">Enroll Now →</a>
+    </div>
+    <div class="course-card">
+      <div class="course-badge">Class 12</div>
+      <h3>MP Board Preparation</h3>
+      <p>Intensive Class 12 MP Board preparation with topic-wise revision, expert guidance from Mahen Sir and Sudeep Sir, and full mock tests.</p>
+      <a href="https://wa.me/918770232537?text=I%27m%20interested%20in%20Class%2012%20MP%20Board%20Coaching" class="btn-sm" target="_blank">Enroll Now →</a>
+    </div>
+    <div class="course-card" style="border-color:rgba(245,166,35,0.25);">
+      <div class="course-badge" style="background:rgba(245,166,35,0.12);color:var(--accent);">★ Specialty</div>
+      <h3>Special Physics Classes (9–12)</h3>
+      <p>Our flagship offering — in-depth Physics classes by Mahen Sir covering Class 9 to 12, with conceptual clarity, problem-solving, and exam strategy.</p>
+      <a href="https://wa.me/918770232537?text=I%27m%20interested%20in%20Special%20Physics%20Classes" class="btn-sm" target="_blank">Enroll Now →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section id="features">
+  <div style="text-align:center;">
+    <div class="section-tag">Why Choose Us</div>
+    <div class="divider" style="margin:0 auto 16px;"></div>
+    <h2>Everything You Need to <span class="accent">Rank Higher</span></h2>
+    <p class="section-sub" style="margin:0 auto 52px;">We don't just teach — we build toppers.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🖥️</div>
+      <h3>Smart Board Classrooms</h3>
+      <p>Modern interactive smart board classrooms make learning visual, engaging, and easier to understand.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🤖</div>
+      <h3>AI Powered Learning</h3>
+      <p>Students get access to AI-powered doubt solving and personalised study assistance — just like top institutes.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">👨‍🏫</div>
+      <h3>Experienced Faculty</h3>
+      <p>Our teachers bring years of coaching expertise and a genuine passion for student success.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">👥</div>
+      <h3>Small Batch Size</h3>
+      <p>Limited seats per batch ensure every student gets personal attention and direct interaction with faculty.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">💡</div>
+      <h3>Doubt Solving Sessions</h3>
+      <p>Dedicated doubt clearing sessions after every class so no student is left behind or confused.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📝</div>
+      <h3>Weekly Test Series</h3>
+      <p>Regular weekly tests with detailed analysis help students track their progress and stay exam-ready.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Faculty -->
+<section id="faculty">
+  <div style="text-align:center;">
+    <div class="section-tag">Our Faculty</div>
+    <div class="divider" style="margin:0 auto 16px;"></div>
+    <h2>Meet the <span class="accent">Minds Behind</span> the Results</h2>
+    <p class="section-sub" style="margin:0 auto 52px;">Our faculty are not just teachers — they are mentors who invest in your success.</p>
+  </div>
+  <div class="faculty-grid" style="max-width:700px;margin:0 auto;">
+    <div class="faculty-card">
+      <div class="faculty-top">
+        <div class="faculty-avatar">M</div>
+        <h3>Mahen Sir</h3>
+        <div class="faculty-role">Founder &amp; Physics Expert</div>
+      </div>
+      <div class="faculty-bottom">
+        <p style="font-size:14px;color:var(--muted);line-height:1.7;">Mahen Sir is the visionary founder of Rankers Vidhyapeeth and a highly experienced Physics educator. His unique concept-based teaching style has helped hundreds of students master Physics and excel in board exams.</p>
+        <div class="faculty-tags">
+          <span class="tag">Physics (9–12)</span>
+          <span class="tag">MP Board Expert</span>
+          <span class="tag">Concept Teaching</span>
+        </div>
+      </div>
+    </div>
+    <div class="faculty-card">
+      <div class="faculty-top">
+        <div class="faculty-avatar">S</div>
+        <h3>Sudeep Sir</h3>
+        <div class="faculty-role">Principal &amp; Academic Head</div>
+      </div>
+      <div class="faculty-bottom">
+        <p style="font-size:14px;color:var(--muted);line-height:1.7;">Sudeep Sir leads the academic operations of Rankers Vidhyapeeth as Principal. With a focus on structured learning and student discipline, he ensures every student receives a result-oriented academic experience.</p>
+        <div class="faculty-tags">
+          <span class="tag">Academic Head</span>
+          <span class="tag">Student Mentoring</span>
+          <span class="tag">Board Strategy</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div style="text-align:center;">
+    <div class="section-tag">Contact Us</div>
+    <div class="divider" style="margin:0 auto 16px;"></div>
+    <h2>Get in <span class="accent">Touch Today</span></h2>
+    <p class="section-sub" style="margin:0 auto 52px;">Ready to start your journey? Reach out and we'll guide you through admissions.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Institute Information</h3>
+      <div class="info-row">
+        <div class="info-icon">📍</div>
+        <div>
+          <div class="info-label">Address</div>
+          <div class="info-val">Diwadiya Road, Ichhawar<br>District Sehore, Madhya Pradesh, India</div>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">📞</div>
+        <div>
+          <div class="info-label">Phone</div>
+          <div class="info-val"><a href="tel:8770232537">8770232537</a></div>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">💬</div>
+        <div>
+          <div class="info-label">WhatsApp</div>
+          <div class="info-val"><a href="https://wa.me/918770232537" target="_blank">8770232537 — Chat Now</a></div>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">⏰</div>
+        <div>
+          <div class="info-label">Timings</div>
+          <div class="info-val">Mon – Sat: 7:00 AM – 8:00 PM<br>Sunday: By Appointment</div>
+        </div>
+      </div>
+      <div style="margin-top:28px;">
+        <a href="https://wa.me/918770232537?text=Hello%2C%20I%20want%20more%20information%20about%20admissions" class="btn btn-primary" target="_blank" style="width:100%;justify-content:center;">💬 Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3>Send a Message</h3>
+      <div id="contactFormWrap">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="fname" placeholder="Enter your full name">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" id="fphone" placeholder="Enter your phone number">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="fmsg" placeholder="Tell us about the course you&#39;re interested in..."></textarea>
+        </div>
+        <button class="btn-submit" onclick="submitForm()">Send Message ✦</button>
+      </div>
+      <div class="form-success" id="formSuccess">
+        ✅ Message sent! We'll contact you on WhatsApp shortly.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#home" class="logo" style="text-decoration:none;">
+        <div class="logo-icon">R</div>
+        Rankers <span>&nbsp;Vidhyapeeth</span>
+      </a>
+      <p>Premium coaching institute in Ichhawar, Sehore — shaping tomorrow's toppers with smart teaching, AI-powered learning, and dedicated faculty.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#home">Home</a></li>
+        <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#about">About Us</a></li>
+        <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#courses">Courses</a></li>
+        <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#faculty">Faculty</a></li>
+        <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#features">Facilities</a></li>
+        <li><a href="file:///C:/Users/Hp/Downloads/rankers_vidhyapeeth.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>📍 Diwadiya Road, Ichhawar<br>District Sehore, MP</p>
+      <p>📞 <a href="tel:8770232537">8770232537</a></p>
+      <p>💬 <a href="https://wa.me/918770232537" target="_blank">WhatsApp Us</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Rankers Vidhyapeeth. All rights reserved.</p>
+    <p style="color:var(--muted);">Diwadiya Road, Ichhawar, District Sehore, MP &nbsp;|&nbsp; Founded by Mahen Sir</p>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/918770232537?text=Hello%2C%20I%20want%20to%20know%20more%20about%20Rankers%20Vidhyapeeth" class="wa-float" target="_blank" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.122 1.525 5.854L.057 23.215a.75.75 0 0 0 .921.921l5.362-1.468A11.953 11.953 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22.043c-1.99 0-3.852-.553-5.434-1.511l-.39-.232-4.04 1.107 1.108-4.04-.233-.39A10.01 10.01 0 0 1 1.957 12C1.957 6.446 6.446 1.957 12 1.957S22.043 6.446 22.043 12 17.554 22.043 12 22.043z"></path>
+  </svg>
+</a>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+  });
+
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let cur = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 80) cur = s.id; });
+    navLinks.forEach(a => {
+      a.classList.remove('active');
+      if (a.getAttribute('href') === '#' + cur) a.classList.add('active');
+    });
+  });
+
+  function submitForm() {
+    const name = document.getElementById('fname').value.trim();
+    const phone = document.getElementById('fphone').value.trim();
+    const msg = document.getElementById('fmsg').value.trim();
+    if (!name || !phone) { alert('Please enter your name and phone number.'); return; }
+    const waMsg = encodeURIComponent(`Hello Rankers Vidhyapeeth,\n\nName: ${name}\nPhone: ${phone}\nMessage: ${msg || 'I want more information about admissions.'}`);
+    window.open(`https://wa.me/918770232537?text=${waMsg}`, '_blank');
+    document.getElementById('contactFormWrap').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  }
+</script>
+
+
+</body></html>
